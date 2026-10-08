@@ -81,7 +81,7 @@ out
 # Nuxt.js build / generate output
 .nuxt
 dist
-.outputgit add .
+.output
 
 # Gatsby files
 .cache/
